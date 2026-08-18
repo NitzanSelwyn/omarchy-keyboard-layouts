@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.nitzanselwyn.keyboard-layouts",
+  "name": "Keyboard Layouts",
+  "version": "0.1.0",
+  "author": "Nitzan Selwyn",
+  "license": "MIT",
+  "description": "Switch and manage Hyprland keyboard layouts from the Omarchy bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Keyboard Layouts",
+    "description": "Left-click to switch layouts; right-click to add or remove them.",
+    "category": "Input",
+    "aliases": ["keyboard", "layout", "language", "xkb"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
