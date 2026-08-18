@@ -1,5 +1,7 @@
 # Keyboard Layouts for Omarchy
 
+![Keyboard Layouts for Omarchy](assets/hero.png)
+
 An Omarchy Quattro bar plugin for switching and managing Hyprland keyboard
 layouts. Left-click the language indicator to switch; right-click it to add or
 remove layouts through a searchable panel.
